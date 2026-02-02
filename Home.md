@@ -1,9 +1,3 @@
-Ciao! Questa è un'ottima base di partenza. Per rendere la wiki di **SquadraCorse** davvero professionale e "user-friendly" per i nuovi collaboratori, dobbiamo lavorare sulla chiarezza visiva e sulla struttura delle informazioni.
-
-Ecco una versione migliorata della home page, con un tono più tecnico ma accessibile, una formattazione pulita e una sezione dedicata all'architettura di sistema.
-
----
-
 # 🏎️ SquadraCorse Wiki
 
 Benvenuti nel repository ufficiale del progetto **SquadraCorse**. Questa applicazione console funge da ponte (bridge) tra l'input dell'utente e l'hardware della macchinina, garantendo un controllo fluido e reattivo.
