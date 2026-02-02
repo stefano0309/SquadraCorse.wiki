@@ -1,7 +1,3 @@
-Ecco una guida completa ed esaustiva per la pagina **Installazione** della wiki, formattata in Markdown e divisa chiaramente per sistema operativo:
-
----
-
 # 🛠️ Guida all'Installazione
 
 Questa pagina spiega come configurare l'ambiente di sviluppo per il progetto **SquadraCorse**. Assicurati di avere [Python 3.x](https://www.python.org/) installato sul tuo sistema prima di iniziare.
