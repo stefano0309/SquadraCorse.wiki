@@ -1,8 +1,8 @@
-# 🏗️ Architettura del Sistema
+# Architettura del Sistema
 
 Il software è strutturato per essere un'interfaccia modulare tra l'hardware di input (volanti/joystick) e il sistema di controllo del veicolo. La logica è suddivisa in tre componenti principali che separano l'esecuzione, la gestione degli oggetti e le funzioni di utilità.
 
-## 🧱 Struttura Modulare
+## Struttura Modulare
 
 ### 1. Entry Point (`main.py`)
 
@@ -34,7 +34,7 @@ Un modulo di supporto che contiene funzioni pure e strumenti per l'interfaccia u
 
 ---
 
-## 🔄 Flusso dei Dati (Data Flow)
+## Flusso dei Dati (Data Flow)
 
 Il sistema opera seguendo questo flusso logico:
 
@@ -50,7 +50,7 @@ Il sistema opera seguendo questo flusso logico:
 
 ---
 
-## 🛠️ Dettagli Tecnici e Stati
+## Dettagli Tecnici e Stati
 
 Il programma si comporta diversamente in base agli attributi della classe `Volante`:
 

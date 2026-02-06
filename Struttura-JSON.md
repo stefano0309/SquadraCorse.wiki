@@ -1,8 +1,8 @@
-# 📄 Struttura del File config.json
+# Struttura del File config.json
 
 Il file `config.json` viene generato automaticamente al primo avvio del software o tramite il comando "Reset mappatura tasti" nel menu impostazioni. Questo file permette di rendere l'applicazione indipendente dal modello di volante utilizzato.
 
-## 🏗️ Schema del File
+## Schema del File
 
 Il file è composto da un unico oggetto JSON che contiene due macro-categorie: `button` e `axis`.
 
@@ -29,7 +29,7 @@ Il file è composto da un unico oggetto JSON che contiene due macro-categorie: `
 
 ---
 
-## 🔍 Descrizione dei Campi
+## Descrizione dei Campi
 
 ### 1. Sezione `button`
 
@@ -56,18 +56,18 @@ Mappa gli ID degli assi analogici (potenziometri) del controller.
 
 ---
 
-## 🛠️ Logica di Caricamento e Parsing
+## Logica di Caricamento e Parsing
 
 Il software gestisce questi dati tramite due funzioni chiave in `utils.py`:
 
 1. **`buttonMap`**: Se il file non esiste, questa funzione cicla gli array `button` e `axis` definiti in `obj.py`, richiedendo l'input all'utente. Se l'input è vuoto, assegna i valori presenti nei `preset` (ottimizzati per hardware standard).
 2. **`loadMap`**: Legge il file e converte i valori (salvati come stringhe nel JSON) in numeri interi (`int`), restituendo due dizionari pronti per l'uso da parte di Pygame.
 
-> **⚠️ Attenzione:** Non modificare manualmente il file `config.json` a meno che tu non conosca esattamente gli ID assegnati dal tuo sistema operativo alla periferica. In caso di errore, cancella il file e riavvia il programma per rigenerarlo.
+> **Attenzione:** Non modificare manualmente il file `config.json` a meno che tu non conosca esattamente gli ID assegnati dal tuo sistema operativo alla periferica. In caso di errore, cancella il file e riavvia il programma per rigenerarlo.
 
 ---
 
-## 🚀 Verso la Trasmissione (Data Packet)
+## Verso la Trasmissione (Data Packet)
 
 Oltre alla configurazione, il software genera pacchetti JSON in tempo reale per l'invio dati. Un tipico pacchetto di controllo ha questa forma:
 

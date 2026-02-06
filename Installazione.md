@@ -1,4 +1,4 @@
-# 🛠️ Guida all'Installazione
+# Guida all'Installazione
 
 Questa pagina spiega come configurare l'ambiente di sviluppo per il progetto **SquadraCorse**. Assicurati di avere [Python 3.x](https://www.python.org/) installato sul tuo sistema prima di iniziare.
 
@@ -14,7 +14,7 @@ cd squadracorse
 
 ---
 
-## 2. Configurazione Ambiente (Windows) 🪟
+## 2. Configurazione Ambiente (Windows)
 
 Segui questi passaggi se utilizzi un sistema Windows (PowerShell o Prompt dei comandi):
 
@@ -47,8 +47,7 @@ pip install -r requirements.txt
 
 ---
 
-## 3. Configurazione Ambiente (Linux) 🐧
-
+## 3. Configurazione Ambiente (Linux)
 Segui questi passaggi su Ubuntu, Debian o altre distribuzioni Linux:
 
 ### Creazione dell'ambiente virtuale
@@ -80,7 +79,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔍 Verifica dell'Installazione
+## Verifica dell'Installazione
 
 Per verificare che tutto sia stato configurato correttamente, prova a visualizzare la lista dei pacchetti installati:
 
@@ -91,7 +90,7 @@ pip list
 
 Dovresti vedere librerie come `pygame` o altre specifiche elencate nel file requirements.
 
-## 💡 Note importanti
+## Note importanti
 
 * **Nome cartella:** L'ambiente virtuale deve chiamarsi esattamente `.venv` perché è già incluso nel file `.gitignore` (per evitare di caricare file pesanti e inutili sul server).
 * **Aggiornamento:** Se il file `requirements.txt` viene modificato da altri collaboratori, esegui nuovamente il comando `pip install -r requirements.txt` per aggiornare il tuo ambiente.
