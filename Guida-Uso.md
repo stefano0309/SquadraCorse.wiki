@@ -1,4 +1,4 @@
-# 🎮 Guida all'Uso del Software
+# Guida all'Uso del Software
 
 Questa guida ti accompagnerà passo dopo passo dall'accensione del sistema al controllo completo del veicolo.
 
@@ -75,7 +75,7 @@ Una volta configurato tutto:
 
 ---
 
-## 💡 Risoluzione Problemi
+## Risoluzione Problemi
 
 * **"Nessun controller trovato":** Controlla il cavo USB e assicurati di aver acceso il volante se ha un interruttore dedicato.
 * **Valori invertiti:** Se accelerando il valore diminuisce invece di aumentare, elimina `config.json` e rifai la configurazione invertendo la pressione dei pedali quando richiesto.

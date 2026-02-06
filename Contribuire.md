@@ -1,20 +1,21 @@
-# 🤝 Contribuire a SquadraCorse
+# Contribuire a Squadra Corse
 
 Siamo felici che tu voglia aiutarci a migliorare il software! Per mantenere il codice leggibile e facilitare l'integrazione di nuove funzionalità, ti chiediamo di seguire queste linee guida.
 
-## 🛠️ Processo di Sviluppo
+## Processo di Sviluppo
 
 1. **Crea un Branch:** Non lavorare mai direttamente sul branch `main`. Crea un branch dedicato alla tua modifica:
 * `feature/nome-funzionalità` per nuove aggiunte.
 * `fix/descrizione-bug` per la correzione di errori.
 
+    Per dubbi su come farlo guarda il file [[CreareBranch]]
 
-2. **Testa il Codice:** Prima di sottoporre una modifica, assicurati che il programma si avvii e che il file `config.json` venga generato/letto correttamente.
-3. **Pull Request (PR):** Invia una PR descrivendo chiaramente cosa hai cambiato e perché.
+1. **Testa il Codice:** Prima di sottoporre una modifica, assicurati che il programma si avvii e che il file `config.json` venga generato/letto correttamente.
+2. **Pull Request (PR):** Invia una PR descrivendo chiaramente cosa hai cambiato e perché.
 
 ---
 
-## 🎨 Guida allo Stile (Coding Standards)
+## Guida allo Stile (Coding Standards)
 
 Il progetto segue una filosofia **ibrida**: logica orientata agli oggetti per il core e funzioni procedurali per le utility.
 
@@ -36,7 +37,7 @@ def gestioneNuovoInput(self, event):
     # 1. Controllo il tipo di evento
     if event.type != pygame.JOYBUTTONDOWN:
         return
-    
+
     # 2. Eseguo la logica
     if event.button == self.buttons["SPECIAL"]:
         self.eseguiAzione()
@@ -56,14 +57,14 @@ Per mantenere l'interfaccia terminale pulita e leggibile:
 
 ---
 
-## 📝 Documentazione e Commenti
+## Documentazione e Commenti
 
 * **Docstrings:** Se aggiungi una funzione complessa in `utils.py`, scrivi una breve riga di spiegazione subito sotto la definizione.
 * **Commenti:** Usa i commenti per spiegare il "perché" di una scelta logica, non il "cosa" sta facendo il codice (che dovrebbe essere chiaro dal nome della funzione).
 
 ---
 
-## 🚀 Check-list pre-commit
+## Check-list pre-commit
 
 Prima di inviare le tue modifiche, controlla che:
 

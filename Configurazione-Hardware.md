@@ -1,4 +1,4 @@
-# 🛠️ Configurazione Hardware e Ambiente da Zero
+# Configurazione Hardware e Ambiente da Zero
 
 Questa guida ti permetterà di configurare il sistema operativo e l'hardware per far girare **SquadraCorse**, indipendentemente dalla tua piattaforma.
 
@@ -12,7 +12,7 @@ Questa guida ti permetterà di configurare il sistema operativo e l'hardware per
 
 ## 2. Installazione Ambiente Python
 
-### 🪟 Windows (Desktop)
+### Windows (Desktop)
 
 1. **Scarica Python:** Vai su [python.org](https://www.python.org/downloads/) e scarica l'ultima versione (3.10+).
 2. **Installazione:** Avvia l'installer. **IMPORTANTE:** Spunta la casella **"Add Python to PATH"** prima di cliccare "Install Now".
@@ -24,7 +24,7 @@ python --version
 
 
 
-### 🐧 Linux (Desktop - Ubuntu/Debian/Mint)
+### Linux (Desktop - Ubuntu/Debian/Mint)
 
 1. **Aggiorna i repository:**
 ```bash
@@ -42,7 +42,7 @@ sudo apt install python3 python3-venv python3-pip libsdl2-dev -y
 
 *Nota: `libsdl2-dev` è fondamentale per permettere a Pygame di leggere i joystick su Linux.*
 
-### ☁️ Linux Server (Raspberry Pi OS Lite / Ubuntu Server)
+### Linux Server (Raspberry Pi OS Lite / Ubuntu Server)
 
 Se usi una versione senza interfaccia grafica (CLI), avrai bisogno di librerie aggiuntive per gestire l'input senza un server X attivo:
 
@@ -108,7 +108,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Check-list Finale di Controllo
+## Check-list Finale di Controllo
 
 | Componente | Stato Atteso |
 | --- | --- |
@@ -117,7 +117,7 @@ pip install -r requirements.txt
 | **Controller** | Connesso via USB e visibile dal sistema |
 | **Pygame** | Installato tramite `requirements.txt` |
 
-### 🛑 Errore Comune su Linux Server
+### Errore Comune su Linux Server
 
 Se ricevi l'errore `pygame.error: No available video device`, non preoccuparti. Il nostro software è console-based, ma Pygame a volte cerca un monitor. Assicurati che nel codice `obj.py` l'inizializzazione sia fatta correttamente per l'uso senza display (il codice attuale è già ottimizzato per la console).
 
